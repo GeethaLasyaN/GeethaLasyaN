@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Geetha Lasya 👋
 
-<!--
-**GeethaLasyaN/GeethaLasyaN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE(Data Science) Student at GITAM University  
+💻 Learning Python, SQL & DSA  
+🌱 Exploring AI, Software Development & Open Source  
+🚀 Building projects and improving every day  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills & Tools
+- Python
+- SQL
+- Git & GitHub
+- VS Code
+- Java (Learning)
+
+---
+
+## 📌 Current Goals
+- Solve LeetCode consistently
+- Build mini projects
+- Learn DSA properly
+- Contribute to Open Source
+- Get internship opportunities
+
+---
+
+## 🔗 Connect With Me
+- LinkedIn: www.linkedin.com/in/geetha-lasya-n-940985338
+- LeetCode: https://leetcode.com/u/Geetha_LasyaN/
+
+---
+
+⭐ Consistency beats perfection.
