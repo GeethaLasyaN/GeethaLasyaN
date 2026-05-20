@@ -8,11 +8,11 @@
 ---
 
 ## 🛠 Skills & Tools
-- Python
+- Python (Learning)
 - SQL
 - Git & GitHub
-- VS Code
-- Java (Learning)
+- UI/UX Basics
+- Data Structures & Algorithms (Learning)
 
 ---
 
