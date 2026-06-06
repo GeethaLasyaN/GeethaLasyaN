@@ -1,13 +1,13 @@
-# Hi, I'm Geetha Lasya 👋
+# Hi, I'm Geetha Lasya N 👋
 
-🎓 CSE(Data Science) Student at GITAM University  
-💻 Learning Python, SQL & DSA  
-🌱 Exploring AI, Software Development & Open Source  
-🚀 Building projects and improving every day  
+ - CSE(Data Science) Student at GITAM University  
+ - Learning Python, SQL & DSA  
+ - Exploring AI, Software Development & Open Source  
+ - Building projects and improving every day  
 
 ---
 
-## 🛠 Skills & Tools
+##  Skills & Tools
 - Python (Learning)
 - SQL
 - Git & GitHub
@@ -16,7 +16,7 @@
 
 ---
 
-## 📌 Current Goals
+##  Current Goals
 - Solve LeetCode consistently
 - Build mini projects
 - Learn DSA properly
@@ -25,7 +25,7 @@
 
 ---
 
-## 🔗 Connect With Me
+##  Connect With Me
 - LinkedIn: www.linkedin.com/in/geetha-lasya-n-940985338
 - LeetCode: https://leetcode.com/u/Geetha_LasyaN/
 
